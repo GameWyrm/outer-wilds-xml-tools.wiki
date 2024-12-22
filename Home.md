@@ -4,3 +4,4 @@ This is a toolset to allow editing (New Horizons)[https://nh.outerwildsmods.com/
 
 What is New Horizons? Well, it's a tool for creating mods for [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html) containing new planets and stories.
 
+If you don't know how to use this tool, you'll want to start with the [Getting Started](https://github.com/GameWyrm/outer-wilds-xml-tools/wiki/Getting-Started) page.
