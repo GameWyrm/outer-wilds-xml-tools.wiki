@@ -12,9 +12,9 @@ If you're using the [Unity Assets](https://github.com/ow-mods/outer-wilds-unity-
 2. Open your Unity project. Navigate to your root Assets folder, right-click the project window, and select "Import Package>Custom Package...".
 3. Pick the Unity Package you downloaded in step 1. A window should appear with assets to add to your project. You should be fine with the defaults. A new folder called "XML Tools" should be created in the root with all the assets from this package.
 
-# Configuration
+# Configuration (Optional)
 
-Add XML Settings/XML User Settings to your gitignore as this contains information for your install specifically. Then, select it in Unity and change the following:
+First, find the file XML Tools/XML User Settings (the purple cog). Commit it as empty to your repo, then add it to your gitignore as this contains information for your install specifically. Then, select it in Unity and change the following:
 
 - Mod Path: The root folder of your mod's local repo (not the Unity project)
 - Icons Path: Where your ship log icons are stored
