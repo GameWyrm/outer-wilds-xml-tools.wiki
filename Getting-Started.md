@@ -20,3 +20,5 @@ Add XML Settings/XML User Settings to your gitignore as this contains informatio
 - Icons Path: Where your ship log icons are stored
 - Vanilla Icons Path: Currently unused. If you have an Outer Wilds rip, this should point to where the vanilla ship log icons are stored as that is where they will be pulled from when vanilla ship logs are supported.
 - Ship Log Font: Set to Space Mono copied from an Outer Wilds rip to have a more accurate Ship Log editor
+
+Now that you have everything set up, you can start working with the editors. Check the appropriate page for the tool you want to use to get started using it.
