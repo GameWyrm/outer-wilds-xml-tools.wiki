@@ -30,7 +30,8 @@ Click a node and look in the Inspector.
 - Randomize: If ticked, a random group of entries will be presented when this node is hit.
 - Entries: Groups of pages that will be shown when this node is hit.
   - Pages: Each page has two text boxes. The top box is the internal translation key of the page, the second box is the actual displayed text in the selected language.
-  - If you want to create new pages, you can either click the "New Page (Auto)" button to create an auto-generated page, type text in the "New Page" field to create a new page with given key, or reuse an existing page. 
+  - If you want to create new pages, you can either click the "New Page (Auto)" button to create an auto-generated page, type text in the "New Page" field to create a new page with given key, or reuse an existing page.
+  - The "Add New Entry Set" creates a new set of possible pages this can show, useful if you use the randomize option.
 - Reveal Facts: A list of facts that will be revealed when you encounter this node.
 - Set Persistent Condition: A persistent condition that will get set when you encounter this node.
 - Set Loop Conditions: A list of temporary loop conditions that will get set when you encounter this node.
