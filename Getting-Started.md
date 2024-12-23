@@ -7,7 +7,8 @@ If you're using the [Unity Assets](https://github.com/ow-mods/outer-wilds-unity-
 
 # Installation
 
-0. THIS PACKAGE IS IN ALPHA. Your Unity project should be in a git repo, and you should create a new branch before importing this package and your existing mod files.
+> [!WARNING]
+> THIS PACKAGE IS IN ALPHA. Your Unity project should be in a git repo, and you should create a new branch before importing this package and your existing mod files.
 1. Download the latest release.
 2. Open your Unity project. Navigate to your root Assets folder, right-click the project window, and select "Import Package>Custom Package...".
 3. Pick the Unity Package you downloaded in step 1. A window should appear with assets to add to your project. You should be fine with the defaults. A new folder called "XML Tools" should be created in the root with all the assets from this package.
