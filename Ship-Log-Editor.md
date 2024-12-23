@@ -22,6 +22,10 @@ A new entry should appear in the top left of the Ship Log editor window (if not,
 
 Click the Import button in the toolbar, and select your ship log XML file. Then, select your System JSON. Finally, select a location to save your new ship log file.
 
+## Creating A New Entry
+
+Click the "Create New Entry..." button. A window will appear. The first drop-down is the planet you want to create the entry for. Then, you'll want to set an ID and name, and optionally the curiosity.
+
 ## Editing Entries
 
 Click an entry to highlight it in the Inspector.
@@ -48,7 +52,7 @@ Click an entry to highlight it in the Inspector.
 - Explore Facts: A list of Explore Facts tied to this entry. You can create a new Explore Fact by either entering text into the "Create new fact with custom ID" field, or pressing "Create new fact with automatic ID". For the same reasons as Rumor Facts, you cannot change the ID of a fact after you create it.
   - Ignore More To Explore: Whether this fact should make the "More To Explore" text appear when not discovered.
   - Text: The text of the fact when the entry is selected. Top field is the internal key, bottom field is the displayed text.
-- Child Entries: List of all child entries.
+- Child Entries: List of all child entries. You can make another entry a child of this entry, but only if it belongs to the same planet file and is not itself a child.
 - DELETE THIS ENTRY: Deletes the selected entry permanently.
 
 ## Exporting
