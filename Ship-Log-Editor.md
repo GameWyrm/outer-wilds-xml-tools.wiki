@@ -3,7 +3,7 @@
 To open the Ship Log Editor, select the Tools menu from the top toolbar, and select XML Tools>Ship Log Editor. This will open a window.
 
 > [!TIP]
-> If you want  Entries will only have photos if you've selected an icons path in the [XML User Settings](https://github.com/GameWyrm/outer-wilds-xml-tools/wiki/XML-Editor-Settings).
+> If you want entries to have their photos, you'll need to set an icons path in the [XML User Settings](https://github.com/GameWyrm/outer-wilds-xml-tools/wiki/XML-Editor-Settings).
 
 > [!NOTE]
 > Vanilla ship logs, conditions, and entries are not currently supported.
