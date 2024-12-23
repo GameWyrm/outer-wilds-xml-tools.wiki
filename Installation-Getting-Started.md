@@ -13,6 +13,12 @@ If you're using the [Unity Assets](https://github.com/ow-mods/outer-wilds-unity-
 2. Open your Unity project. Navigate to your root Assets folder, right-click the project window, and select "Import Package>Custom Package...".
 3. Pick the Unity Package you downloaded in step 1. A window should appear with assets to add to your project. You should be fine with the defaults. A new folder called "XML Tools" should be created in the root with all the assets from this package.
 
+# Updating
+
+1. Download the new release that you are updating to.
+2. Import the package into your Assets root.
+3. The import window will appear. Unless otherwise specified, you should only have the Code folder and Editor References file ticked, then click Import.
+
 # Configuration (Optional)
 
 First, find the file XML Tools/XML User Settings (the purple cog). Commit it as empty to your repo, then add it to your gitignore as this contains information for your install specifically. Then, select it in Unity and change the following:
